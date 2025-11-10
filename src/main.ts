@@ -1,6 +1,6 @@
-import { AppModule } from './app.module';
+import { AppModule } from "./app.module";
 
-const PORT = process.env.PORT || 3000;
+const PORT = Bun.env.PORT || 3000;
 
 async function bootstrap() {
   const app = new AppModule();
@@ -15,4 +15,3 @@ async function bootstrap() {
 }
 
 bootstrap().catch(console.error);
-
