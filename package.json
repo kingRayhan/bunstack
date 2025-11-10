@@ -1,0 +1,23 @@
+{
+  "name": "bun-stack",
+  "version": "1.0.0",
+  "description": "API built with Bun serve using NestJS-like structure",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "bun run src/main.ts",
+    "start": "bun run src/main.ts",
+    "build": "bun build src/main.ts --outdir ./dist",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "bun",
+    "api",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  }
+}
